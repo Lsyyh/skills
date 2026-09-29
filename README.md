@@ -1,0 +1,26 @@
+# skills
+
+A collection of personal [Claude Code](https://code.claude.com/docs/en/skills) / [Codex](https://developers.openai.com/codex) skills for academic research workflows. Each subdirectory is a self-contained skill — see its README for details.
+
+## Available skills
+
+| Skill | Description |
+|-------|-------------|
+| [paper-overview-figure](paper-overview-figure/) | Design or refine an academic method Overview figure: text layout → image-generation drafts → editable SVG → caption and human-edit review. |
+
+## Installation
+
+```bash
+git clone https://github.com/Lsyyh/skills.git
+mkdir -p ~/.claude/skills   # or ~/.codex/skills
+
+# symlink (stays in sync with the repo checkout)
+ln -s "$PWD/skills/paper-overview-figure" ~/.claude/skills/paper-overview-figure
+
+# or copy a snapshot
+cp -r skills/paper-overview-figure ~/.claude/skills/
+```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
