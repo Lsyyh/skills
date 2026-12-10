@@ -7,6 +7,7 @@ A collection of personal [Claude Code](https://code.claude.com/docs/en/skills) /
 | Skill | Description |
 |-------|-------------|
 | [paper-overview-figure](paper-overview-figure/) | Design or refine an academic method Overview figure: text layout → image-generation drafts → editable SVG → caption and human-edit review. |
+| [software-copyright-optimizer](software-copyright-optimizer/) | Optimize Chinese software copyright (CPCC) filings: diagnose AI/template boilerplate, refactor source code cleanly with AST/equivalence checks, draft evidence-backed manuals/forms, and verify Times New Roman A4 Word layout. |
 
 ## Installation
 
