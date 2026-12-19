@@ -1,0 +1,4 @@
+interface:
+  display_name: "肾小球电镜批量预标注"
+  short_description: "按 B5 类别预标注肾小球电镜图，修补接缝、清理碎片并核验实际掩膜"
+  default_prompt: "使用 $gfb-tem-annotation 按 B5 规则批量预标注指定的肾小球电镜图，并报告逐图覆盖率和待复核区域。"
