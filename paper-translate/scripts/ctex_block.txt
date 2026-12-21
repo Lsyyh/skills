@@ -1,0 +1,11 @@
+% --- Chinese (XeLaTeX) support ---
+\usepackage[UTF8]{ctex}
+\setmainfont{Times New Roman}[Ligatures=TeX]
+\setmonofont{Consolas}[Scale=0.92]
+\AtBeginDocument{%
+  \renewcommand{\figurename}{图}%
+  \renewcommand{\tablename}{表}%
+  \renewcommand{\refname}{参考文献}%
+  \renewcommand{\abstractname}{摘要}%
+}
+\setlength{\emergencystretch}{3em}
